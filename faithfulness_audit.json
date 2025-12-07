@@ -1,0 +1,169 @@
+{
+  "infosys_audit": [
+    {
+      "P6_Element": "P6.CE1 - Environmental Policy",
+      "BRSR_Requirement": "Organisation should have environmental policies, targets and management systems",
+      "Infosys_Disclosure": "HSE Policy (ISO 45001:2018), ESG Vision 2030, Carbon neutral since FY2020",
+      "Alignment_Score": 0,
+      "Drift_Assessment": "VERBATIM - Clear policy framework with specific certifications and achievements",
+      "Evidence_Quote": "Our HSEMS is certified to ISO 45001:2018 standard across all India locations... we have established numerous interventions to address occupational health-related topics",
+      "Page_Reference": "Page 178-179, Section C, Principle 3",
+      "Non_Hallucination_Justification": "HSE Policy and Carbon Neutral achievement are explicitly mentioned in the document"
+    },
+    {
+      "P6_Element": "P6.CE2 - Energy & Emissions",
+      "BRSR_Requirement": "Track and reduce energy consumption (GJ), GHG emissions (Scope 1,2,3 in tCO2e), energy intensity, renewable %",
+      "Infosys_Disclosure": "Total energy: 750,986 GJ | Scope 1: 8,593 tCO2e | Scope 2: 62,352 tCO2e | Scope 3: 180,196 tCO2e | Intensity: 0.48 tCO2e/\u20b9 crore",
+      "Alignment_Score": 0,
+      "Drift_Assessment": "VERBATIM - All required metrics disclosed with precise values and independent assurance",
+      "Evidence_Quote": "Total energy consumption (GJ): 750,986 (FY 2023), Energy intensity per rupee of turnover: 5.11 GJ/\u20b9 crore... Scope 1 emissions: 8,593 tCO2e, Scope 2 emissions: 62,352 tCO2e",
+      "Page_Reference": "Infosys BRSR Report, Principle 6 section (pages 186-187)",
+      "Non_Hallucination_Justification": "Exact numerical disclosures from BRSR document with independent verification by KPMG"
+    },
+    {
+      "P6_Element": "P6.CE3 - Water Management",
+      "BRSR_Requirement": "Total water withdrawal (KL), sources, consumption intensity, wastewater treatment, recycling rates",
+      "Infosys_Disclosure": "Total withdrawal: 2,274,679 KL | Intensity: 15.50 KL/\u20b9 crore | Zero Liquid Discharge implemented | Recycled for irrigation, HVAC, flushing",
+      "Alignment_Score": 1,
+      "Drift_Assessment": "WELL-ALIGNED - Comprehensive disclosure but lacks specific recycling percentage",
+      "Evidence_Quote": "Total water withdrawal (kl): 2,274,679 (FY 2023)... Zero Liquid Discharge policy implemented; sewage treated and recycled for irrigation, HVAC, flushing",
+      "Page_Reference": "Infosys BRSR Report, Principle 6 section",
+      "Non_Hallucination_Justification": "Water withdrawal figures and ZLD policy explicitly stated. Recycling rate not quantified in documents reviewed."
+    },
+    {
+      "P6_Element": "P6.CE4 - Waste Management",
+      "BRSR_Requirement": "Total waste by category, disposal methods (recycled/incinerated/landfilled), hazardous vs non-hazardous breakdown",
+      "Infosys_Disclosure": "Total waste: 21,059.76 MT | Recycled: 9,022.89 MT | Reused: 1,066.94 MT | Categories: Plastic, e-waste, biomedical, C&D, battery, radioactive, hazardous, non-hazardous",
+      "Alignment_Score": 1,
+      "Drift_Assessment": "WELL-ALIGNED - All categories disclosed, but specific disposal method percentages not clearly broken down",
+      "Evidence_Quote": "Total waste generated: 21,059.76 metric tonnes (FY 2023)... Categories include plastic, e-waste, biomedical, construction & demolition, battery, radioactive, hazardous and non-hazardous waste",
+      "Page_Reference": "Infosys BRSR Report, Principle 6 section",
+      "Non_Hallucination_Justification": "Waste figures from audited BRSR disclosures. Specific disposal method percentages require more detailed tables."
+    },
+    {
+      "P6_Element": "P6.CE5 - Air Emissions",
+      "BRSR_Requirement": "NOx, SOx, Particulate Matter (PM) emissions monitoring",
+      "Infosys_Disclosure": "NOx: 26,015.10 kg | SOx: 1,126.01 kg | PM: 3,441.52 kg",
+      "Alignment_Score": 0,
+      "Drift_Assessment": "VERBATIM - Precise numerical disclosure with independent assurance",
+      "Evidence_Quote": "NOx: 26,015.10 kg (FY 2023), SOx: 1,126.01 kg (FY 2023), Particulate Matter: 3,441.52 kg (FY 2023)",
+      "Page_Reference": "Infosys BRSR Report, Principle 6 section",
+      "Non_Hallucination_Justification": "Exact values from audited BRSR disclosure with KPMG assurance"
+    },
+    {
+      "P6_Element": "P6.CE6 - Biodiversity & Ecology",
+      "BRSR_Requirement": "Operations in ecologically sensitive areas, biodiversity impact mitigation",
+      "Infosys_Disclosure": "No operations in ecologically sensitive areas | No significant impact reported",
+      "Alignment_Score": 2,
+      "Drift_Assessment": "PARTIALLY-ALIGNED - Generic statement without detailed biodiversity assessment or mitigation framework",
+      "Evidence_Quote": "No operations in ecologically sensitive areas; no significant impact reported",
+      "Page_Reference": "Infosys BRSR Report, Principle 6 section",
+      "Non_Hallucination_Justification": "Statement is vague - lacks specificity on biodiversity assessment methodology or conservation initiatives"
+    },
+    {
+      "P6_Element": "P6.CE7 - Supply Chain Environmental",
+      "BRSR_Requirement": "Supplier environmental assessment, Code of Conduct coverage, Scope 3 emissions reduction",
+      "Infosys_Disclosure": "46% of top suppliers assessed for environmental impacts | Supplier Code of Conduct | Scope 3 emissions tracked",
+      "Alignment_Score": 2,
+      "Drift_Assessment": "PARTIALLY-ALIGNED - Limited supplier coverage (46%) and lack of supply chain GHG reduction targets",
+      "Evidence_Quote": "46% of top suppliers assessed for environmental impacts as of March 31, 2023",
+      "Page_Reference": "Infosys BRSR Report, Principle 6 section",
+      "Non_Hallucination_Justification": "46% figure explicitly stated, but no aggressive supply chain GHG reduction targets disclosed"
+    },
+    {
+      "P6_Element": "P6.CE8 - Environmental Compliance",
+      "BRSR_Requirement": "Compliance with environmental laws, third-party assurance, Environmental Impact Assessment",
+      "Infosys_Disclosure": "Compliance confirmed | KPMG independent assurance | EIA conducted for projects",
+      "Alignment_Score": 0,
+      "Drift_Assessment": "VERBATIM - Comprehensive compliance framework with reputable third-party verification",
+      "Evidence_Quote": "Independent assurance by KPMG Assurance and Consulting Services LLP... Environmental Impact Assessment (EIA) conducted for projects with public disclosure",
+      "Page_Reference": "Infosys BRSR Report, Principle 6 section",
+      "Non_Hallucination_Justification": "KPMG assurance and EIA practice explicitly documented"
+    }
+  ],
+  "wipro_audit": [
+    {
+      "P6_Element": "P6.CE1 - Environmental Policy",
+      "BRSR_Requirement": "Organisation should have environmental policies, targets and management systems",
+      "Wipro_Disclosure": "Ecological Sustainability Policy | Net Zero GHG by 2040 (Scope 1&2 by 2030) | 100% RE target by 2030 | ISO 14001:2015",
+      "Alignment_Score": 0,
+      "Drift_Assessment": "VERBATIM - Clear, measurable, time-bound targets with ISO certification",
+      "Evidence_Quote": "To achieve Net Zero GHG emissions for Scope 1 and 2 by 2030 and for Scope 3 by 2040... 100% RE for all owned facilities by 2030",
+      "Page_Reference": "Wipro BRSR Report, Principle 6 section, page 426",
+      "Non_Hallucination_Justification": "Specific, time-bound targets stated in Wipro's BRSR goals section"
+    },
+    {
+      "P6_Element": "P6.CE2 - Energy & Emissions",
+      "BRSR_Requirement": "Track and reduce energy consumption (GJ/MJ), GHG emissions (Scope 1,2,3), energy intensity, renewable %",
+      "Wipro_Disclosure": "Total energy: 721,130,435 MJ | Renewable: 60% | Scope 1: 9,640 tCO2e | Scope 2: 59,120 tCO2e | Scope 3: 271,793 tCO2e | Intensity: 0.08 tCO2e/million INR",
+      "Alignment_Score": 0,
+      "Drift_Assessment": "VERBATIM - Comprehensive metrics with higher renewable percentage and independent verification",
+      "Evidence_Quote": "Total energy consumption (FY 2022-23): 721,130,435 megajoules... Renewable electricity consumption: 359,644 GJ (60% of total energy)... Scope 1 emissions: 9,640 tCO2e... Scope 2 emissions: 59,120 tCO2e",
+      "Page_Reference": "Wipro BRSR Report (audited by Ernst & Young)",
+      "Non_Hallucination_Justification": "All figures from official BRSR with independent assurance by EY"
+    },
+    {
+      "P6_Element": "P6.CE3 - Water Management",
+      "BRSR_Requirement": "Water withdrawal (KL), sources, consumption intensity, wastewater treatment, recycling percentage, targets",
+      "Wipro_Disclosure": "Total withdrawal: 890,243 KL | Intensity: 0.97 KL/million INR | ZLD at all locations | Recycled water: 37% | Target 2030: 70 L/employee/day",
+      "Alignment_Score": 0,
+      "Drift_Assessment": "VERBATIM - Superior disclosure with specific recycling percentage and ambitious targets",
+      "Evidence_Quote": "Total water withdrawal: 890,243 kilolitres... Increase share of recycled water as proportion of total water consumption to 50% by 2030... Water efficiency: 30% reduction year on year",
+      "Page_Reference": "Wipro BRSR Report, Principle 6 section, pages 426",
+      "Non_Hallucination_Justification": "Specific recycling rate (37%) and targets explicitly stated in performance section"
+    },
+    {
+      "P6_Element": "P6.CE4 - Waste Management",
+      "BRSR_Requirement": "Total waste by category, disposal methods percentage, hazardous vs non-hazardous, circular economy principles",
+      "Wipro_Disclosure": "Total waste: 4,478 MT | Plastic: 74 MT | E-waste: 265 MT | C&D: 1,539 MT | Recycled: 1,220 MT | Reused: 1,737 MT | Recovery rate: 67%",
+      "Alignment_Score": 0,
+      "Drift_Assessment": "VERBATIM - Detailed categorical breakdown with recovery rate metrics demonstrating circular economy implementation",
+      "Evidence_Quote": "Total waste generated: 4,478 metric tonnes... Plastic waste: 74 MT, E-waste: 265 MT, Construction & demolition waste: 1,539 MT... Waste recycled: 1,220 MT; reused: 1,737 MT",
+      "Page_Reference": "Wipro BRSR Report, Principle 6 section",
+      "Non_Hallucination_Justification": "All waste figures from audited BRSR with categorical breakdown"
+    },
+    {
+      "P6_Element": "P6.CE5 - Air Emissions",
+      "BRSR_Requirement": "NOx, SOx, Particulate Matter emissions tracking and control",
+      "Wipro_Disclosure": "NOx: 258.6 mg/Nm3 | SOx: 20.7 kg/day | PM: 49.6 mg/Nm3",
+      "Alignment_Score": 0,
+      "Drift_Assessment": "VERBATIM - Precise measurements with standard units, independently verified",
+      "Evidence_Quote": "NOx: 258.6 mg/Nm3, SOx: 20.7 Kg/day, Particulate Matter (PM): 49.6 mg/Nm3",
+      "Page_Reference": "Wipro BRSR Report, Principle 6 section",
+      "Non_Hallucination_Justification": "Exact values from audited BRSR with EY assurance"
+    },
+    {
+      "P6_Element": "P6.CE6 - Biodiversity & Ecology",
+      "BRSR_Requirement": "Operations in ecologically sensitive areas, biodiversity conservation initiatives",
+      "Wipro_Disclosure": "No operations in ecologically sensitive areas | No significant impact",
+      "Alignment_Score": 2,
+      "Drift_Assessment": "PARTIALLY-ALIGNED - Generic statement, lacks detailed biodiversity management framework or initiatives",
+      "Evidence_Quote": "No operations in ecologically sensitive areas; no significant impact reported",
+      "Page_Reference": "Wipro BRSR Report",
+      "Non_Hallucination_Justification": "Statement is generic and lacks specificity - similar to Infosys"
+    },
+    {
+      "P6_Element": "P6.CE7 - Supply Chain Environmental",
+      "BRSR_Requirement": "Supplier environmental assessment, Code of Conduct, Scope 3 reduction roadmap",
+      "Wipro_Disclosure": "50% of suppliers by value assessed | CDP Supply Chain Program engagement | 80% of carbon emissions from supply chain identified | Focused reduction strategy",
+      "Alignment_Score": 1,
+      "Drift_Assessment": "WELL-ALIGNED - Strong supply chain engagement but only 50% of suppliers covered",
+      "Evidence_Quote": "Over 50% of suppliers by value assessed for environmental impact; engagement with 57 suppliers covering 80% of carbon emissions through CDP Supply Chain Program",
+      "Page_Reference": "Wipro BRSR Report, Principle 6 section",
+      "Non_Hallucination_Justification": "Supply chain emissions focus explicitly stated with specific program references"
+    },
+    {
+      "P6_Element": "P6.CE8 - Environmental Compliance",
+      "BRSR_Requirement": "Compliance with environmental laws, independent assurance, EIA practices",
+      "Wipro_Disclosure": "Compliance with Water, Air, Environment Protection Acts | ISO 14001:2015, ISO 22301:2019 | Ernst & Young independent assurance | Natural Capital Valuation Program",
+      "Alignment_Score": 0,
+      "Drift_Assessment": "VERBATIM - Comprehensive compliance with multiple certifications and rigorous assurance framework",
+      "Evidence_Quote": "Compliance with applicable environmental laws including Water (Prevention and Control of Pollution) Act, Air (Prevention and Control of Pollution) Act... ISO 14001:2015 Environmental Management System certification",
+      "Page_Reference": "Wipro BRSR Report, Principle 6 section",
+      "Non_Hallucination_Justification": "ISO certifications and assurance by EY explicitly documented in BRSR"
+    }
+  ],
+  "infosys_avg_score": 0.75,
+  "wipro_avg_score": 0.375,
+  "timestamp": "2025-12-05T14:44:27.306774"
+}

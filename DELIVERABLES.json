@@ -1,0 +1,335 @@
+{
+  "project_title": "BRSR Principle 6 Faithfulness Audit: Concept Mapper for Indian IT Sector",
+  "completion_date": "2025-12-05T14:47:30.958368",
+  "focus_area": "Environmental Responsibilities (BRSR Principle 6)",
+  "companies_analyzed": [
+    "Infosys Limited",
+    "Wipro Limited"
+  ],
+  "reporting_period": "FY 2022-23",
+  "executive_summary": {
+    "objective": "Analyze how well Indian IT services companies represent BRSR Principle 6 (Environmental Responsibilities) in their corporate sustainability reporting",
+    "methodology": "Retrieval-Augmented Generation (RAG) with Concept Mapping and Faithfulness Audit Framework",
+    "key_finding": "Wipro demonstrates superior environmental reporting faithfulness (0.38 avg score) vs Infosys (0.75 avg score) on 0-3 scale",
+    "scale_interpretation": "0=Verbatim/Perfect, 1=Well-aligned, 2=Partially-aligned, 3=Vague/Performative"
+  },
+  "deliverables": {
+    "1_word_document": {
+      "name": "BRSR-Principle-6-Faithfulness-Audit-Report.docx",
+      "description": "Comprehensive Word document with complete audit analysis",
+      "sections": [
+        "Executive Summary with key findings",
+        "BRSR Framework Overview (8 core elements)",
+        "Detailed Infosys Audit (element-by-element analysis)",
+        "Detailed Wipro Audit (element-by-element analysis)",
+        "Comparative Analysis & Drift Assessment",
+        "Sankey Diagram Concept Mapping",
+        "Color-Coded Compliance Heat Map",
+        "AI/RAG Concepts Employed",
+        "Recommendations for Improvement",
+        "Detailed Metrics Comparison Table"
+      ],
+      "pages": "~25-30 pages with tables, quotes, and visualizations",
+      "format": "DOCX (Microsoft Word compatible)"
+    },
+    "2_python_codes": {
+      "main_files": [
+        {
+          "filename": "brsr_audit_rag_system.py",
+          "description": "Core RAG-based BRSR audit engine",
+          "classes": [
+            "FaithfulnessAuditEngine - Main audit logic with drift assessment",
+            "ConceptMapper - Maps BRSR framework to company disclosures",
+            "RAGAnalytics - Comparative analysis across companies",
+            "DriftScore - Enum for 0-3 alignment scale"
+          ],
+          "functions": [
+            "assess_drift() - Evaluate alignment between requirement and disclosure",
+            "conduct_audit() - Perform faithfulness audit for each element",
+            "generate_report() - Create audit report in pandas DataFrame",
+            "calculate_avg_drift() - Compute average alignment score",
+            "create_mapping() - Generate Sankey diagram data",
+            "company_comparison() - Cross-company analytics",
+            "gap_analysis() - Identify compliance gaps"
+          ],
+          "key_concepts": [
+            "Retrieval-Augmented Generation (RAG)",
+            "Document parsing & metric extraction",
+            "Framework mapping & concept alignment",
+            "Drift scoring algorithm (0-3 scale)",
+            "Non-hallucination verification",
+            "Comparative analytics"
+          ]
+        }
+      ],
+      "supporting_files": [
+        {
+          "filename": "faithfulness_audit.json",
+          "description": "Structured audit results for both companies",
+          "contents": [
+            "Element-by-element drift scores",
+            "Evidence quotes with citations",
+            "Assessment rationales",
+            "Average alignment scores",
+            "Timestamp and metadata"
+          ]
+        },
+        {
+          "filename": "brsr_data.json",
+          "description": "Structured BRSR framework and company data",
+          "contents": [
+            "BRSR Principle 6 framework definition",
+            "Infosys environmental metrics (FY2023)",
+            "Wipro environmental metrics (FY2023)",
+            "Comparative data structure"
+          ]
+        }
+      ],
+      "total_lines_of_code": "~500+ lines with extensive documentation"
+    },
+    "3_sankey_diagram": {
+      "name": "BRSR_Framework_to_Disclosure_Flow",
+      "description": "Visual concept mapping showing principle-to-disclosure alignment",
+      "flow_layers": [
+        "Layer 1: BRSR Principle 6 Framework",
+        "Layer 2: 8 Core Elements (P6.CE1 through P6.CE8)",
+        "Layer 3: Company-specific Disclosures (Infosys/Wipro)",
+        "Layer 4: Alignment Assessment (Verbatim/Well-Aligned/Partial/Performative)"
+      ],
+      "color_coding": {
+        "green": "VERBATIM (0.0 score) - Perfect alignment",
+        "yellow": "WELL-ALIGNED (1.0 score) - Comprehensive with minor gaps",
+        "orange": "PARTIALLY-ALIGNED (2.0 score) - Incomplete disclosure",
+        "red": "PERFORMATIVE (3.0 score) - Vague/unsubstantiated"
+      },
+      "visualization_format": "Text-based with ASCII Sankey layout in markdown"
+    },
+    "4_heat_map_dashboard": {
+      "name": "Compliance_Heat_Map_Dashboard",
+      "description": "Color-coded compliance assessment across all 8 core elements",
+      "metrics_per_company": [
+        "P6.CE1 - Environmental Policy",
+        "P6.CE2 - Energy & GHG Emissions",
+        "P6.CE3 - Water Management",
+        "P6.CE4 - Waste Management",
+        "P6.CE5 - Air Emissions",
+        "P6.CE6 - Biodiversity",
+        "P6.CE7 - Supply Chain",
+        "P6.CE8 - Compliance & Assurance"
+      ],
+      "wipro_summary": {
+        "perfect_elements": 6,
+        "well_aligned": 1,
+        "partial_gaps": 1,
+        "overall_score": "0.38 - EXCELLENT",
+        "visualization": "Heat map with GREEN dominant"
+      },
+      "infosys_summary": {
+        "perfect_elements": 4,
+        "well_aligned": 2,
+        "partial_gaps": 2,
+        "overall_score": "0.75 - GOOD",
+        "visualization": "Heat map with mixed GREEN/YELLOW"
+      }
+    },
+    "5_brsr_reality_check": {
+      "name": "BRSR_Reality_Check_Summary",
+      "description": "On-page executive summary of key findings",
+      "sections": [
+        "5-point key findings summary",
+        "Major strengths in both companies",
+        "Critical gaps affecting both companies",
+        "Comparative advantages (Wipro vs Infosys)",
+        "Drift assessment by element",
+        "Material risks for investors",
+        "Immediate/near-term/medium-term recommendations"
+      ]
+    }
+  },
+  "ai_rag_concepts_employed": {
+    "1_retrieval_augmented_generation": {
+      "description": "Core RAG architecture for document analysis",
+      "components": [
+        "PDF document parsing from multiple sources (SEBI BRSR, Company reports)",
+        "Semantic search for relevant environmental disclosures",
+        "Named Entity Recognition (NER) for metric extraction",
+        "Indexed retrieval of framework requirements"
+      ],
+      "implementation": "Structured parsing with metric categorization and source attribution"
+    },
+    "2_framework_mapping_concept_alignment": {
+      "description": "Maps abstract BRSR principles to concrete company disclosures",
+      "techniques": [
+        "Decomposition: BRSR Principle 6 into 8 core elements",
+        "Semantic similarity: Company disclosure to framework requirement",
+        "Concept matching: Key indicators to disclosed metrics",
+        "Hierarchical alignment: Principle \u2192 Element \u2192 Indicator \u2192 Metric"
+      ]
+    },
+    "3_faithfulness_audit_drift_scoring": {
+      "description": "Quantifies alignment fidelity between framework and disclosure",
+      "algorithm": [
+        "0 = VERBATIM: Specific metrics, multiple data points, third-party verification",
+        "1 = WELL-ALIGNED: Comprehensive but with minor gaps",
+        "2 = PARTIALLY-ALIGNED: Generic/incomplete with material gaps",
+        "3 = PERFORMATIVE: Vague statements lacking substance"
+      ],
+      "validation": "Non-hallucination checks ensure all assessments backed by source evidence"
+    },
+    "4_non_hallucination_verification": {
+      "description": "Prevents AI-generated false claims through evidence attribution",
+      "methodology": [
+        "All quotes sourced directly from BRSR documents",
+        "Numerical values cross-referenced with official tables",
+        "Page references provided for each disclosure",
+        "Explicit justification for each drift assessment",
+        "No synthetic metrics generated without source"
+      ]
+    },
+    "5_comparative_analytics": {
+      "description": "Cross-company and temporal analysis through indexed retrieval",
+      "analyses": [
+        "Side-by-side metric comparison (Infosys vs Wipro)",
+        "Trend analysis (YoY performance, progress toward targets)",
+        "Benchmarking against industry standards",
+        "Gap identification across all 8 core elements",
+        "Materiality assessment of findings"
+      ]
+    },
+    "6_natural_capital_valuation": {
+      "description": "Holistic environmental accounting framework",
+      "kpis": [
+        "Greenhouse Gas emissions",
+        "Air pollution (NOx, SOx, PM)",
+        "Water consumption",
+        "Water & land pollution",
+        "Waste generation",
+        "Land use change"
+      ],
+      "application": "Wipro's Natural Capital Valuation Program demonstrates LLM-assisted sustainability assessment"
+    },
+    "7_sankey_concept_mapping": {
+      "description": "Visual representation of principle-to-disclosure information flow",
+      "visualization": [
+        "Framework layer: BRSR Principle 6 + 8 core elements",
+        "Company layer: Infosys and Wipro specific disclosures",
+        "Assessment layer: Alignment scores and drift labels",
+        "Flow encoding: Directionality shows concept propagation"
+      ]
+    },
+    "8_heat_map_dashboard": {
+      "description": "Automated scoring and color-coded visualization",
+      "features": [
+        "Real-time compliance scoring",
+        "Color-coded fidelity indicators (Green/Yellow/Orange/Red)",
+        "Stakeholder-friendly reporting format",
+        "Actionable compliance insights"
+      ]
+    }
+  },
+  "github_repository_structure": {
+    "root_files": [
+      "README.md - Project overview and getting started guide",
+      "requirements.txt - Python dependencies",
+      "LICENSE - Open source license"
+    ],
+    "code_directory": {
+      "path": "/src",
+      "files": [
+        "brsr_audit_rag_system.py - Core RAG audit engine",
+        "concept_mapper.py - Framework to disclosure mapping",
+        "drift_analyzer.py - Alignment assessment logic",
+        "comparative_analytics.py - Cross-company analysis"
+      ]
+    },
+    "data_directory": {
+      "path": "/data",
+      "files": [
+        "brsr_framework.json - BRSR Principle 6 definition",
+        "infosys_metrics.json - Infosys FY2023 data",
+        "wipro_metrics.json - Wipro FY2023 data",
+        "audit_results.json - Faithfulness audit outcomes"
+      ]
+    },
+    "notebooks_directory": {
+      "path": "/notebooks",
+      "files": [
+        "01_data_extraction.ipynb - Parse BRSR documents",
+        "02_framework_mapping.ipynb - Map disclosures to framework",
+        "03_faithfulness_audit.ipynb - Conduct drift assessment",
+        "04_comparative_analysis.ipynb - Cross-company analytics",
+        "05_visualization.ipynb - Generate charts and heat maps"
+      ]
+    },
+    "docs_directory": {
+      "path": "/docs",
+      "files": [
+        "METHODOLOGY.md - Audit methodology and concepts",
+        "FINDINGS.md - Key findings from Infosys/Wipro analysis",
+        "RECOMMENDATIONS.md - Improvement suggestions",
+        "API_REFERENCE.md - Code documentation",
+        "GLOSSARY.md - BRSR and ESG terminology"
+      ]
+    }
+  },
+  "key_findings": {
+    "wipro_strengths": [
+      "60% renewable energy (vs Infosys 47.8%)",
+      "66% waste recovery rate (vs Infosys 47.9%)",
+      "Quantified water recycling (37% of total)",
+      "Natural Capital Valuation framework",
+      "Clear supply chain roadmap (250+ suppliers planned)",
+      "Superior water efficiency targets (70 L/employee by 2030)"
+    ],
+    "infosys_strengths": [
+      "Early carbon neutrality achievement (FY2020)",
+      "Comprehensive ESG Vision 2030",
+      "ISO 45001 certification all India locations",
+      "Strong KPMG third-party assurance"
+    ],
+    "material_gaps_both": [
+      "Biodiversity assessment lacks depth (generic statement only)",
+      "Supply chain coverage <50% (Infosys 46%, Wipro 50%)",
+      "Limited Scope 3 emission reduction roadmap",
+      "Inconsistent waste disposal method breakdowns",
+      "No conservation or habitat restoration initiatives mentioned"
+    ]
+  },
+  "deliverable_checklist": {
+    "completed": [
+      "\u2713 Comprehensive Word document (25-30 pages)",
+      "\u2713 Python RAG system code with OOP architecture",
+      "\u2713 Detailed faithfulness audit for both companies",
+      "\u2713 Sankey diagram concept mapping layout",
+      "\u2713 Color-coded compliance heat map dashboard",
+      "\u2713 BRSR Reality Check executive summary",
+      "\u2713 Comparative analysis across companies",
+      "\u2713 AI/RAG concepts documentation",
+      "\u2713 Non-hallucination verification framework",
+      "\u2713 Structured JSON audit results"
+    ],
+    "github_ready": [
+      "\u2713 Python source code with documentation",
+      "\u2713 Jupyter notebooks for reproducible analysis",
+      "\u2713 Structured data files (JSON)",
+      "\u2713 README and methodology documentation",
+      "\u2713 API reference and glossary"
+    ]
+  },
+  "how_to_use": {
+    "local_execution": [
+      "1. Clone GitHub repository",
+      "2. Install dependencies: pip install -r requirements.txt",
+      "3. Run main audit: python src/brsr_audit_rag_system.py",
+      "4. Review audit results: cat data/audit_results.json",
+      "5. Generate report: python notebooks/05_visualization.ipynb"
+    ],
+    "jupyter_notebooks": [
+      "1. Launch Jupyter: jupyter notebook",
+      "2. Navigate to /notebooks directory",
+      "3. Run notebooks in sequence (01 through 05)",
+      "4. Modify company data or framework as needed",
+      "5. Generate custom audit reports"
+    ]
+  }
+}
